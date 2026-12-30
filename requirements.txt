@@ -1,0 +1,38 @@
+# DocuMind AI pinned dependencies (tested on Python 3.14 / macOS arm64; Python 3.11+ supported)
+# System dependencies required separately: Tesseract OCR (tesseract-ocr) and poppler (poppler-utils).
+
+# Core RAG & Vector Store
+chromadb==1.5.9
+sentence-transformers==6.3.0
+rank-bm25==0.2.2
+numpy==2.4.2
+
+# Document Loaders & OCR
+PyMuPDF==1.27.2.3
+pdfplumber==0.11.9
+python-docx==1.2.0
+python-pptx==1.0.2
+pytesseract==0.3.13
+Pillow==12.2.0
+openpyxl==3.1.5
+beautifulsoup4==4.14.3
+
+# LLM Providers
+google-genai==3.12.0
+openai==3.76.1
+requests==2.33.1
+
+# UI & Configuration
+streamlit==1.69.0
+python-dotenv==1.2.4
+pydantic==2.14.4
+
+# Testing & Sample Doc Generation
+pytest==9.2.0
+fpdf2==2.8.7
+
+# PDF Interview Guide Build Toolchain
+markdown==3.11.5
+weasyprint==70.0
+Pygments==2.20.0
+matplotlib==3.10.8

@@ -1,0 +1,295 @@
+{
+  "timestamp": "2026-12-30T12:22:48.191417+00:00",
+  "embedding_model": "all-MiniLM-L6-v2",
+  "llm_provider": "gemini",
+  "llm_mode": "live",
+  "top_k": 5,
+  "score_threshold": 0.35,
+  "use_hybrid_search": true,
+  "documents_ingested": 9,
+  "metrics": {
+    "hit_rate_at_k": 1.0,
+    "mrr_at_k": 1.0,
+    "answer_correctness": 1.0,
+    "citation_coverage": 1.0,
+    "refusal_rate": 1.0,
+    "hits_at_k": "10/10",
+    "correct_answers": "10/10",
+    "exact_refusals": "5/5"
+  },
+  "ingested": [
+    {
+      "file": "department_budget.xlsx",
+      "chunks": 1,
+      "ocr_pages": 0
+    },
+    {
+      "file": "faq_portal.html",
+      "chunks": 2,
+      "ocr_pages": 0
+    },
+    {
+      "file": "incident_runbook.txt",
+      "chunks": 2,
+      "ocr_pages": 0
+    },
+    {
+      "file": "nova_handbook.pdf",
+      "chunks": 5,
+      "ocr_pages": 0
+    },
+    {
+      "file": "product_roadmap.docx",
+      "chunks": 4,
+      "ocr_pages": 0
+    },
+    {
+      "file": "q4_board_deck.pptx",
+      "chunks": 3,
+      "ocr_pages": 0
+    },
+    {
+      "file": "rag_release_notes.md",
+      "chunks": 3,
+      "ocr_pages": 0
+    },
+    {
+      "file": "regional_sales.csv",
+      "chunks": 1,
+      "ocr_pages": 0
+    },
+    {
+      "file": "scanned_invoice.png",
+      "chunks": 1,
+      "ocr_pages": 1
+    }
+  ],
+  "in_document_results": [
+    {
+      "id": "q1",
+      "question": "How many days per week can NovaTech full-time engineering employees work remotely?",
+      "expected_file": "nova_handbook.pdf",
+      "retrieved_files": [
+        "nova_handbook.pdf",
+        "nova_handbook.pdf",
+        "q4_board_deck.pptx",
+        "nova_handbook.pdf",
+        "nova_handbook.pdf"
+      ],
+      "hit_at_k": true,
+      "rank": 1,
+      "max_vector_score": 0.7695,
+      "answer_correct": true,
+      "refused": false,
+      "cited": true,
+      "answer_preview": "Full-time engineering and product employees may work remotely up to 3 days per week [Source 1]."
+    },
+    {
+      "id": "q2",
+      "question": "What is the annual Paid Vacation (PTO) allowance and carryover limit?",
+      "expected_file": "nova_handbook.pdf",
+      "retrieved_files": [
+        "nova_handbook.pdf",
+        "nova_handbook.pdf",
+        "faq_portal.html",
+        "nova_handbook.pdf",
+        "nova_handbook.pdf"
+      ],
+      "hit_at_k": true,
+      "rank": 1,
+      "max_vector_score": 0.5708,
+      "answer_correct": true,
+      "refused": false,
+      "cited": true,
+      "answer_preview": "The annual Paid Vacation (PTO) allowance is 22 working days, and the carryover limit is 5 days [Source 1, Source 2]."
+    },
+    {
+      "id": "q3",
+      "question": "How much is the one-time home office stipend for new hires?",
+      "expected_file": "nova_handbook.pdf",
+      "retrieved_files": [
+        "nova_handbook.pdf",
+        "nova_handbook.pdf",
+        "nova_handbook.pdf",
+        "product_roadmap.docx"
+      ],
+      "hit_at_k": true,
+      "rank": 1,
+      "max_vector_score": 0.5102,
+      "answer_correct": true,
+      "refused": false,
+      "cited": true,
+      "answer_preview": "The one-time home office stipend for new full-time hires is $1,200 USD [Source 1]."
+    },
+    {
+      "id": "q4",
+      "question": "Within how many hours must security incidents be reported?",
+      "expected_file": "nova_handbook.pdf",
+      "retrieved_files": [
+        "nova_handbook.pdf",
+        "nova_handbook.pdf",
+        "incident_runbook.txt",
+        "incident_runbook.txt",
+        "nova_handbook.pdf"
+      ],
+      "hit_at_k": true,
+      "rank": 1,
+      "max_vector_score": 0.4395,
+      "answer_correct": true,
+      "refused": false,
+      "cited": true,
+      "answer_preview": "Security incidents, including suspected phishing emails or lost devices, must be reported within 1 hour of discovery [Source 1]."
+    },
+    {
+      "id": "q5",
+      "question": "Who owns the Q2 2026 Anomaly Alert Engine milestone in Project Aurora?",
+      "expected_file": "product_roadmap.docx",
+      "retrieved_files": [
+        "product_roadmap.docx",
+        "product_roadmap.docx",
+        "product_roadmap.docx",
+        "q4_board_deck.pptx",
+        "q4_board_deck.pptx"
+      ],
+      "hit_at_k": true,
+      "rank": 1,
+      "max_vector_score": 0.5607,
+      "answer_correct": true,
+      "refused": false,
+      "cited": true,
+      "answer_preview": "Arjun Mehta owns the Q2 2026 Anomaly Alert Engine milestone [Source 2]."
+    },
+    {
+      "id": "q6",
+      "question": "How much does Aurora Growth cost per month?",
+      "expected_file": "product_roadmap.docx",
+      "retrieved_files": [
+        "product_roadmap.docx",
+        "product_roadmap.docx",
+        "q4_board_deck.pptx",
+        "product_roadmap.docx",
+        "q4_board_deck.pptx"
+      ],
+      "hit_at_k": true,
+      "rank": 1,
+      "max_vector_score": 0.7083,
+      "answer_correct": true,
+      "refused": false,
+      "cited": true,
+      "answer_preview": "Aurora Growth costs $899 per month [Source 1]."
+    },
+    {
+      "id": "q7",
+      "question": "What was NovaTech's Annual Recurring Revenue (ARR) in Q4 2025?",
+      "expected_file": "q4_board_deck.pptx",
+      "retrieved_files": [
+        "q4_board_deck.pptx",
+        "q4_board_deck.pptx",
+        "nova_handbook.pdf",
+        "nova_handbook.pdf",
+        "product_roadmap.docx"
+      ],
+      "hit_at_k": true,
+      "rank": 1,
+      "max_vector_score": 0.7556,
+      "answer_correct": true,
+      "refused": false,
+      "cited": true,
+      "answer_preview": "NovaTech's Annual Recurring Revenue (ARR) in Q4 2025 was $21.8M [Source 1]."
+    },
+    {
+      "id": "q8",
+      "question": "What is the initial acknowledgement SLA for a SEV-1 critical outage?",
+      "expected_file": "incident_runbook.txt",
+      "retrieved_files": [
+        "incident_runbook.txt",
+        "incident_runbook.txt",
+        "product_roadmap.docx",
+        "product_roadmap.docx",
+        "q4_board_deck.pptx"
+      ],
+      "hit_at_k": true,
+      "rank": 1,
+      "max_vector_score": 0.6154,
+      "answer_correct": true,
+      "refused": false,
+      "cited": true,
+      "answer_preview": "The initial acknowledgement SLA for a SEV-1 critical outage is 5 minutes [Source 1]."
+    },
+    {
+      "id": "q9",
+      "question": "What is the total amount due on the CloudStack invoice?",
+      "expected_file": "scanned_invoice.png",
+      "retrieved_files": [
+        "scanned_invoice.png",
+        "nova_handbook.pdf",
+        "q4_board_deck.pptx",
+        "nova_handbook.pdf",
+        "product_roadmap.docx"
+      ],
+      "hit_at_k": true,
+      "rank": 1,
+      "max_vector_score": 0.7461,
+      "answer_correct": true,
+      "refused": false,
+      "cited": true,
+      "answer_preview": "The total amount due on the CloudStack invoice is $6,343.45 [Source 1]."
+    },
+    {
+      "id": "q10",
+      "question": "What is the Engineering department's allocated 2026 budget?",
+      "expected_file": "department_budget.xlsx",
+      "retrieved_files": [
+        "department_budget.xlsx",
+        "q4_board_deck.pptx",
+        "nova_handbook.pdf",
+        "product_roadmap.docx",
+        "nova_handbook.pdf"
+      ],
+      "hit_at_k": true,
+      "rank": 1,
+      "max_vector_score": 0.469,
+      "answer_correct": true,
+      "refused": false,
+      "cited": true,
+      "answer_preview": "The Engineering department's allocated 2026 budget is $9,200,000 USD [Source 1]."
+    }
+  ],
+  "out_of_document_results": [
+    {
+      "id": "o1",
+      "question": "Who won the 2022 FIFA World Cup final?",
+      "exact_refusal": true,
+      "max_vector_score": 0.1648,
+      "answer": "This information is not available in the uploaded document."
+    },
+    {
+      "id": "o2",
+      "question": "What is the recipe for baking classic French croissants?",
+      "exact_refusal": true,
+      "max_vector_score": 0.1048,
+      "answer": "This information is not available in the uploaded document."
+    },
+    {
+      "id": "o3",
+      "question": "What is the current share price of Tesla on the NASDAQ?",
+      "exact_refusal": true,
+      "max_vector_score": 0.3484,
+      "answer": "This information is not available in the uploaded document."
+    },
+    {
+      "id": "o4",
+      "question": "Who directed the 1994 film The Shawshank Redemption?",
+      "exact_refusal": true,
+      "max_vector_score": 0.0678,
+      "answer": "This information is not available in the uploaded document."
+    },
+    {
+      "id": "o5",
+      "question": "How do you treat a jellyfish sting with household remedies?",
+      "exact_refusal": true,
+      "max_vector_score": 0.0814,
+      "answer": "This information is not available in the uploaded document."
+    }
+  ]
+}

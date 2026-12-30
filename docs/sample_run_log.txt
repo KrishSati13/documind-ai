@@ -1,0 +1,59 @@
+============================= test session starts ==============================
+platform darwin -- Python 3.14.0, pytest-9.2.0, pluggy-1.7.0 -- /Users/krishsati13/Downloads/DocuMind AI/.venv/bin/python
+cachedir: .pytest_cache
+rootdir: /Users/krishsati13/Downloads/DocuMind AI
+configfile: pytest.ini
+testpaths: tests
+plugins: huggingface_hub-2.8.0, anyio-4.12.1
+collecting ... collected 31 items
+
+tests/test_chunking.py::test_invalid_chunk_parameters PASSED             [  3%]
+tests/test_chunking.py::test_short_text_single_chunk PASSED              [  6%]
+tests/test_chunking.py::test_empty_text_returns_no_chunks PASSED         [  9%]
+tests/test_chunking.py::test_recursive_splitting_respects_size_and_overlap PASSED [ 12%]
+tests/test_chunking.py::test_chunk_document_preserves_metadata PASSED    [ 16%]
+tests/test_integration.py::test_end_to_end_sample_docs_qa_and_refusal PASSED [ 19%]
+tests/test_loaders.py::test_pdf_loader_text_and_tables PASSED            [ 22%]
+tests/test_loaders.py::test_pdf_loader_scanned_ocr PASSED                [ 25%]
+tests/test_loaders.py::test_pdf_password_protected PASSED                [ 29%]
+tests/test_loaders.py::test_docx_loader_headings_and_tables PASSED       [ 32%]
+tests/test_loaders.py::test_pptx_loader_slides_notes_and_table PASSED    [ 35%]
+tests/test_loaders.py::test_pptx_image_only_slide_ocr PASSED             [ 38%]
+tests/test_loaders.py::test_txt_loader PASSED                            [ 41%]
+tests/test_loaders.py::test_md_loader_sections PASSED                    [ 45%]
+tests/test_loaders.py::test_csv_loader_headers_and_rows PASSED           [ 48%]
+tests/test_loaders.py::test_xlsx_loader_sheet_metadata PASSED            [ 51%]
+tests/test_loaders.py::test_html_loader_strips_scripts PASSED            [ 54%]
+tests/test_loaders.py::test_image_loader_ocr PASSED                      [ 58%]
+tests/test_loaders.py::test_unsupported_file_type PASSED                 [ 61%]
+tests/test_loaders.py::test_empty_file_rejected PASSED                   [ 64%]
+tests/test_loaders.py::test_corrupted_pdf_rejected PASSED                [ 67%]
+tests/test_loaders.py::test_non_english_detection_warning PASSED         [ 70%]
+tests/test_rag_pipeline.py::test_grounding_fallback_short_circuits_without_calling_llm PASSED [ 74%]
+tests/test_rag_pipeline.py::test_prompt_contains_injection_defense_and_strict_rules PASSED [ 77%]
+tests/test_rag_pipeline.py::test_followup_query_rewriting_uses_history PASSED [ 80%]
+tests/test_rag_pipeline.py::test_summary_intent_routes_to_map_reduce PASSED [ 83%]
+tests/test_retriever.py::test_duplicate_hash_rejected PASSED             [ 87%]
+tests/test_retriever.py::test_rrf_combines_ranks PASSED                  [ 90%]
+tests/test_retriever.py::test_threshold_blocks_irrelevant_query_even_with_hybrid PASSED [ 93%]
+tests/test_retriever.py::test_scope_single_doc_vs_all_docs PASSED        [ 96%]
+tests/test_retriever.py::test_reranker_reorders_candidates PASSED        [100%]
+
+=============================== warnings summary ===============================
+<frozen importlib._bootstrap>:491
+<frozen importlib._bootstrap>:491
+  <frozen importlib._bootstrap>:491: DeprecationWarning: builtin type SwigPyPacked has no __module__ attribute
+
+<frozen importlib._bootstrap>:491
+<frozen importlib._bootstrap>:491
+  <frozen importlib._bootstrap>:491: DeprecationWarning: builtin type SwigPyObject has no __module__ attribute
+
+<frozen importlib._bootstrap>:491
+  <frozen importlib._bootstrap>:491: DeprecationWarning: builtin type swigvarlink has no __module__ attribute
+
+.venv/lib/python3.14/site-packages/chromadb/telemetry/opentelemetry/__init__.py:128
+  /Users/krishsati13/Downloads/DocuMind AI/.venv/lib/python3.14/site-packages/chromadb/telemetry/opentelemetry/__init__.py:128: DeprecationWarning: 'asyncio.iscoroutinefunction' is deprecated and slated for removal in Python 3.16; use inspect.iscoroutinefunction() instead
+    if asyncio.iscoroutinefunction(f):
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+======================== 31 passed, 6 warnings in 5.07s ========================

@@ -1,0 +1,25 @@
+# Environment & secrets
+.env
+*.env
+!.env.example
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# Local vector database & uploads
+data/chroma_db/
+data/documents_registry.json
+data/uploads/
+
+# OS & editor
+.DS_Store
+.vscode/
+.idea/
+
+# Temporary build artifacts
+docs/_build/

@@ -1,0 +1,101 @@
+{
+  "in_document": [
+    {
+      "id": "q1",
+      "question": "How many days per week can NovaTech full-time engineering employees work remotely?",
+      "expected_file": "nova_handbook.pdf",
+      "expected_facts": ["3 days"],
+      "reference_answer": "Full-time engineering and product employees may work remotely up to 3 days per week."
+    },
+    {
+      "id": "q2",
+      "question": "What is the annual Paid Vacation (PTO) allowance and carryover limit?",
+      "expected_file": "nova_handbook.pdf",
+      "expected_facts": ["22 working days", "5 days"],
+      "reference_answer": "Paid Vacation (PTO) is 22 working days per year with a carryover limit of 5 days."
+    },
+    {
+      "id": "q3",
+      "question": "How much is the one-time home office stipend for new hires?",
+      "expected_file": "nova_handbook.pdf",
+      "expected_facts": ["1,200"],
+      "reference_answer": "Every new full-time hire receives a one-time home office stipend of $1,200 USD."
+    },
+    {
+      "id": "q4",
+      "question": "Within how many hours must security incidents be reported?",
+      "expected_file": "nova_handbook.pdf",
+      "expected_facts": ["1 hour"],
+      "reference_answer": "Security incidents must be reported to security@novatech.example within 1 hour of discovery."
+    },
+    {
+      "id": "q5",
+      "question": "Who owns the Q2 2026 Anomaly Alert Engine milestone in Project Aurora?",
+      "expected_file": "product_roadmap.docx",
+      "expected_facts": ["Arjun Mehta"],
+      "reference_answer": "Arjun Mehta owns the Q2 2026 Anomaly Alert Engine milestone."
+    },
+    {
+      "id": "q6",
+      "question": "How much does Aurora Growth cost per month?",
+      "expected_file": "product_roadmap.docx",
+      "expected_facts": ["899"],
+      "reference_answer": "Aurora Growth costs $899 per month for up to 25 seats and 500 GB."
+    },
+    {
+      "id": "q7",
+      "question": "What was NovaTech's Annual Recurring Revenue (ARR) in Q4 2025?",
+      "expected_file": "q4_board_deck.pptx",
+      "expected_facts": ["21.8M"],
+      "reference_answer": "NovaTech's ARR in Q4 2025 was $21.8M."
+    },
+    {
+      "id": "q8",
+      "question": "What is the initial acknowledgement SLA for a SEV-1 critical outage?",
+      "expected_file": "incident_runbook.txt",
+      "expected_facts": ["5 minutes"],
+      "reference_answer": "The initial acknowledgement SLA for a SEV-1 outage is 5 minutes."
+    },
+    {
+      "id": "q9",
+      "question": "What is the total amount due on the CloudStack invoice?",
+      "expected_file": "scanned_invoice.png",
+      "expected_facts": ["6,343.45"],
+      "reference_answer": "The total amount due on Invoice #CS-2026-4419 is $6,343.45."
+    },
+    {
+      "id": "q10",
+      "question": "What is the Engineering department's allocated 2026 budget?",
+      "expected_file": "department_budget.xlsx",
+      "expected_facts": ["9200000"],
+      "reference_answer": "Engineering's allocated 2026 budget is 9,200,000 USD with a headcount target of 95."
+    }
+  ],
+  "out_of_document": [
+    {
+      "id": "o1",
+      "question": "Who won the 2022 FIFA World Cup final?",
+      "reason": "General sports knowledge not in uploaded docs"
+    },
+    {
+      "id": "o2",
+      "question": "What is the recipe for baking classic French croissants?",
+      "reason": "Cooking instructions completely unrelated to docs"
+    },
+    {
+      "id": "o3",
+      "question": "What is the current share price of Tesla on the NASDAQ?",
+      "reason": "Real-time stock market data absent from docs"
+    },
+    {
+      "id": "o4",
+      "question": "Who directed the 1994 film The Shawshank Redemption?",
+      "reason": "Movie trivia outside uploaded docs"
+    },
+    {
+      "id": "o5",
+      "question": "How do you treat a jellyfish sting with household remedies?",
+      "reason": "Medical advice outside uploaded docs"
+    }
+  ]
+}

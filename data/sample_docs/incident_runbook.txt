@@ -1,0 +1,17 @@
+NovaTech Production Incident Runbook (Version 3.4)
+Last Updated: December 2025
+
+Severity Levels and Response SLAs:
+- SEV-1 (Critical Outage): Complete service unavailability or data loss risk.
+  Initial acknowledgement SLA: 5 minutes. Executive update every 30 minutes.
+  Target resolution window: 2 hours.
+- SEV-2 (Major Degradation): Core feature impaired for > 20% of customers.
+  Initial acknowledgement SLA: 15 minutes. Status page update every 60 minutes.
+- SEV-3 (Minor Issue): Non-critical bug with workaround available.
+  Initial acknowledgement SLA: 4 business hours.
+
+Escalation Contacts:
+- Primary On-Call Bridge: #inc-response-warroom in Slack.
+- Incident Commander Rotation: managed via PagerDuty policy "Core-SRE-Primary".
+- Post-Mortem Requirement: A blameless post-mortem document must be published within
+  72 hours after closing any SEV-1 or SEV-2 incident.
